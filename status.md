@@ -329,7 +329,7 @@ look into `C:\MDaemon\Docs\API` for the SDK documentation and examples.
 | `MD_GatewayLicenseFull` | :white_check_mark: | :red_circle: |                         |
 | `MD_GetGatewayCount`    | :white_check_mark: |              |                         |
 | `MD_GetGatewayNames`    | :white_check_mark: |              |                         |
-| `MD_InitGatewayInfo`    |                    |              |                         |
+| `MD_InitGatewayInfo`    | :white_check_mark: |              |                         |
 | `MD_VerifyGatewayInfo`  |                    |              |                         |
 | `MD_WriteGateway`       |                    |              |                         |
 
