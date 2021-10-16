@@ -42,10 +42,10 @@ look into `C:\MDaemon\Docs\API` for the SDK documentation and examples.
 
 ## Database functions
 
-| API                                     |    Implemented     | Undocumented | Notes |
-|-----------------------------------------|:------------------:|:------------:|-------|
-| `MD_GetAppDir(): string;`               | :white_check_mark: |              |       |
-| `MD_GetDBPath(db: MdDatabase): string;` | :white_check_mark: |              |       |
+| API            |    Implemented     | Undocumented | Notes |
+|----------------|:------------------:|:------------:|-------|
+| `MD_GetAppDir` | :white_check_mark: |              |       |
+| `MD_GetDBPath` | :white_check_mark: |              |       |
 
 ## Messaging functions
 
