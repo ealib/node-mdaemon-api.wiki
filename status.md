@@ -1,350 +1,181 @@
 # APIs implementation status
 
-- [Introduction](#introduction)
-- [Application level functions](#application-level-functions)
-- [Database functions](#database-functions)
-- [Messaging functions](#messaging-functions)
-- [Domain management functions](#domain-management-functions)
-- [Account grouping functions](#account-grouping-functions)
-- [Account management functions](#account-management-functions)
-- [IMAP folder and rule management functions](#imap-folder-and-rule-management-functions)
-- [Mailing list management functions](#mailing-list-management-functions)
-- [Gateway related functions](#gateway-related-functions)
-- [Alias related functions](#alias-related-functions)
-- [Clustering](#clustering)
-
 ## Introduction
 
-All functions available in official MDaemon® SDK are available to
-Node.js via `node-mdaemon-api`, but most of them are *unimplemented*.
+Please, not that only *some* functions available in the official
+MDaemon® SDK are available to Node.js via `node-mdaemon-api`, but many
+more are not yet implemented.
 
-Unimplemented APIs are due either to:
+## How to find out what is available
 
-- API binding code to be written;
-- API is undocumented.
+A status document quickly becomes obsolete. So it was decided to provide
+instructions for finding out what `node-mdaemon-api` does directly via
+Node.js.
 
-APIs are grouped below as documented in official MDaemon® SDK.
+We assume that the package `node-mdaemon-api` has already been installed
+(with npm or yarn):
 
-MDaemon® SDK is not available separately from the very MDaemon®.
-After installing MDaemon® - for instance in `C:\MDaemon` directory -
-look into `C:\MDaemon\Docs\API` for the SDK documentation and examples.
+    npm install node-mdaemon-api
 
-## Application level functions
+Launch Node.js and load the package `node-mdaemon-api`. Finally:
 
-| API                    |    Implemented     | Undocumented | Notes          |
-|------------------------|:------------------:|:------------:|----------------|
-| `MD_CreateFileName`    | :white_check_mark: |              | *to be tested* |
-| `MD_GetSharedUserInfo` | :white_check_mark: |              |                |
-| `MD_RegisterWindow`    | :white_check_mark: |              |                |
-| `MD_ReloadUsers`       | :white_check_mark: |              |                |
-| `MD_UnregisterWindow`  | :white_check_mark: |              |                |
-| `MD_UserLicenseFull`   | :white_check_mark: | :red_circle: |                |
+- **to find all exported properties**, simply try to print the constant
+  (`md` in the example below, from version 21.5.1-alpha.1) you loaded
+  the package in.
 
-## Database functions
+```dos
 
-| API            |    Implemented     | Undocumented | Notes |
-|----------------|:------------------:|:------------:|-------|
-| `MD_GetAppDir` | :white_check_mark: |              |       |
-| `MD_GetDBPath` | :white_check_mark: |              |       |
+Microsoft Windows [Version 6.3.9600]
+(c) 2013 Microsoft Corporation. All rights reserved.
 
-## Messaging functions
+C:\
 
-| API                     |    Implemented     | Undocumented | Notes |
-|-------------------------|:------------------:|:------------:|-------|
-| `MD_InitMessageInfo`    | :white_check_mark: |              |       |
-| `MD_SendInstantMessage` | :white_check_mark: | :red_circle: |       |
-| `MD_SpoolMessage`       | :white_check_mark: |              |       |
-| `MD_VerifyMessageInfo`  | :white_check_mark: |              |       |
+C:\>node
+Welcome to Node.js v16.13.1.
+Type ".help" for more information.
+> const md = require('node-mdaemon-api');
+undefined
+> md
+{
+  isBadHandle: [Function (anonymous)],
+  getMdInfo: [Function (anonymous)],
+  getModuleInfo: [Function (anonymous)],
+  login: [Function (anonymous)],
+  loginSync: [Function (anonymous)],
+  readDomainGatewaysSync: [Function (anonymous)],
+  readDomainGateways: [Function (anonymous)],
+  readDomainsSync: [Function (anonymous)],
+  readDomains: [Function (anonymous)],
+  readMailingListsSync: [Function (anonymous)],
+  readMailingLists: [Function (anonymous)],
+  readUserGroupsSync: [Function (anonymous)],
+  readUserGroups: [Function (anonymous)],
+  readUserTemplatesSync: [Function (anonymous)],
+  readUserTemplates: [Function (anonymous)],
+  readUsersSync: [Function (anonymous)],
+  readUsers: [Function (anonymous)],
+  MD_CalGetDefaultFolder: [Function (anonymous)],
+  MD_ContactGetDefaultFolder: [Function (anonymous)],
+  MD_DocumentCopyDocument: [Function (anonymous)],
+  MD_DocumentCopyFileIntoFolder: [Function (anonymous)],
+  MD_DocumentDeleteDocument: [Function (anonymous)],
+  MD_DocumentFreeItem: [Function (anonymous)],
+  MD_DocumentGetDefaultFolder: [Function (anonymous)],
+  MD_DocumentGetFileName: [Function (anonymous)],
+  MD_DocumentGetFileSize: [Function (anonymous)],
+  MD_DocumentGetId: [Function (anonymous)],
+  MD_DocumentGetItem: [Function (anonymous)],
+  MD_DocumentGetModifiedBy: [Function (anonymous)],
+  MD_DocumentGetModifiedTime: [Function (anonymous)],
+  MD_NoteGetDefaultFolder: [Function (anonymous)],
+  MD_TaskGetDefaultFolder: [Function (anonymous)],
+  MD_ClearListSettingsCache: [Function (anonymous)],
+  MD_DeleteList: [Function (anonymous)],
+  MD_InitListInfo: [Function (anonymous)],
+  MD_ListExists: [Function (anonymous)],
+  MD_ListGetCount: [Function (anonymous)],
+  MD_ListGetNames: [Function (anonymous)],
+  MD_AppPasswordGetCount: [Function (anonymous)],
+  MD_ClearSettingsCache: [Function (anonymous)],
+  MD_ClusterGetEnabled: [Function (anonymous)],
+  MD_ClusterGetLocalNodeId: [Function (anonymous)],
+  MD_ClusterGetLocalServerGUID: [Function (anonymous)],
+  MD_ClusterGetLocalServerId: [Function (anonymous)],
+  MD_ClusterGetNodeId: [Function (anonymous)],
+  MD_ClusterGetPrimaryComputerName: [Function (anonymous)],
+  MD_ClusterGetServerGUID: [Function (anonymous)],
+  MD_ClusterGetServerId: [Function (anonymous)],
+  MD_ClusterLocalNodeIsPrimary: [Function (anonymous)],
+  MD_CreateAlias: [Function (anonymous)],
+  MD_CreateFileName: [Function (anonymous)],
+  MD_DeleteAlias: [Function (anonymous)],
+  MD_DeleteAllAliases: [Function (anonymous)],
+  MD_DeleteDomain: [Function (anonymous)],
+  MD_DeleteGateway: [Function (anonymous)],
+  MD_FlagReloadUsers: [Function (anonymous)],
+  MD_GatewayLicenseFull: [Function (anonymous)],
+  MD_GetAppDir: [Function (anonymous)],
+  MD_GetByAlias: [Function (anonymous)],
+  MD_GetByEmail: [Function (anonymous)],
+  MD_GetByFullName: [Function (anonymous)],
+  MD_GetByMailDir: [Function (anonymous)],
+  MD_GetByMailbox: [Function (anonymous)],
+  MD_GetDBPath: [Function (anonymous)],
+  MD_GetDirSize: [Function (anonymous)],
+  MD_GetDomainCount: [Function (anonymous)],
+  MD_GetDomainNameUsingIP: [Function (anonymous)],
+  MD_GetDomainNames: [Function (anonymous)],
+  MD_GetDomainsGAB: [Function (anonymous)],
+  MD_GetEmail: [Function (anonymous)],
+  MD_GetFileCount: [Function (anonymous)],
+  MD_GetForwardingInfo: [Function (anonymous)],
+  MD_GetFree: [Function (anonymous)],
+  MD_GetGatewayCount: [Function (anonymous)],
+  MD_GetGatewayNames: [Function (anonymous)],
+  MD_GetIsAdmin: [Function (anonymous)],
+  MD_GetIsDomainAdmin: [Function (anonymous)],
+  MD_GetLicensesUsed: [Function (anonymous)],
+  MD_GetPassword: [Function (anonymous)],
+  MD_GetPruningFlags: [Function (anonymous)],
+  MD_GetSharedUserInfo: [Function (anonymous)],
+  MD_GetUserInfo: [Function (anonymous)],
+  MD_GroupAddMember: [Function (anonymous)],
+  MD_GroupClearCache: [Function (anonymous)],
+  MD_GroupCreate: [Function (anonymous)],
+  MD_GroupDelete: [Function (anonymous)],
+  MD_GroupExists: [Function (anonymous)],
+  MD_GroupFindMember: [Function (anonymous)],
+  MD_GroupGetAll: [Function (anonymous)],
+  MD_GroupGetAllWithDesc: [Function (anonymous)],
+  MD_GroupGetCount: [Function (anonymous)],
+  MD_GroupGetMembers: [Function (anonymous)],
+  MD_GroupGetUserGroups: [Function (anonymous)],
+  MD_GroupInit: [Function (anonymous)],
+  MD_GroupRemoveMember: [Function (anonymous)],
+  MD_GroupRename: [Function (anonymous)],
+  MD_GroupRenameMember: [Function (anonymous)],
+  MD_InitDomainInfo: [Function (anonymous)],
+  MD_InitGatewayInfo: [Function (anonymous)],
+  MD_InitMessageInfo: [Function (anonymous)],
+  MD_InitUserInfo: [Function (anonymous)],
+  MD_InvalidateAliases: [Function (anonymous)],
+  MD_InvalidateBadPasswords: [Function (anonymous)],
+  MD_InvalidateLANIPs: [Function (anonymous)],
+  MD_IsAVLicenseTooSmall: [Function (anonymous)],
+  MD_IsDBConnected: [Function (anonymous)],
+  MD_IsLicenseActive: [Function (anonymous)],
+  MD_IsProVersion: [Function (anonymous)],
+  MD_IsTrialVersion: [Function (anonymous)],
+  MD_IsValidAlias: [Function (anonymous)],
+  MD_LogonUser: [Function (anonymous)],
+  MD_RegisterWindow: [Function (anonymous)],
+  MD_ReloadUsers: [Function (anonymous)],
+  MD_RenameDomain: [Function (anonymous)],
+  MD_SendInstantMessage: [Function (anonymous)],
+  MD_SetIsDomainAdmin: [Function (anonymous)],
+  MD_SpoolMessage: [Function (anonymous)],
+  MD_UnregisterWindow: [Function (anonymous)],
+  MD_UpdateSuppressList: [Function (anonymous)],
+  MD_UserCount: [Function (anonymous)],
+  MD_UserExists: [Function (anonymous)],
+  MD_UserLicenseFull: [Function (anonymous)],
+  MD_ValidateUser: [Function (anonymous)],
+  MD_ValidateUserEx: [Function (anonymous)],
+  MD_VerifyAccountDB: [Function (anonymous)],
+  MD_VerifyDomainInfo: [Function (anonymous)],
+  MD_VerifyMessageInfo: [Function (anonymous)],
+  MD_VerifyUserInfo: [Function (anonymous)],
+  MD_WriteDomain: [Function (anonymous)]
+}
+>
+```
 
-## Domain management functions
+- **to exclude all functions**, use
 
-| API                       |    Implemented     | Undocumented | Notes |
-|---------------------------|:------------------:|:------------:|-------|
-| `MD_DeleteDomain`         | :white_check_mark: |              |       |
-| `MD_GetDomainCount`       | :white_check_mark: |              |       |
-| `MD_GetDomainNameUsingIP` | :white_check_mark: |              |       |
-| `MD_GetDomainNames`       | :white_check_mark: |              |       |
-| `MD_GetDomainsGAB`        | :white_check_mark: |              |       |
-| `MD_InitDomainInfo`       | :white_check_mark: |              |       |
-| `MD_RenameDomain`         | :white_check_mark: |              |       |
-| `MD_UpdateSuppressList`   | :white_check_mark: |              |       |
-| `MD_VerifyDomainInfo`     | :white_check_mark: |              |       |
-| `MD_WriteDomain`          | :white_check_mark: |              |       |
+```js
+> > Object.getOwnPropertyNames(md).filter(n => typeof md[n] !== 'function');
+[ 'isReady', 'mdAppPath', 'version', 'versions', 'versionsMatch' ]
+```
 
-## Account grouping functions
-
-| API                      |    Implemented     | Undocumented | Notes |
-|--------------------------|:------------------:|:------------:|-------|
-| `MD_GroupAddMember`      | :white_check_mark: |              |       |
-| `MD_GroupClearCache`     | :white_check_mark: |              |       |
-| `MD_GroupCreate`         |                    |              |       |
-| `MD_GroupDelete`         | :white_check_mark: |              |       |
-| `MD_GroupExists`         | :white_check_mark: |              |       |
-| `MD_GroupFindMember`     |                    |              |       |
-| `MD_GroupFree`           |                    |              |       |
-| `MD_GroupGetADGroup`     |                    |              |       |
-| `MD_GroupGetAll`         | :white_check_mark: |              |       |
-| `MD_GroupGetAllWithDesc` | :white_check_mark: |              |       |
-| `MD_GroupGetCount`       | :white_check_mark: |              |       |
-| `MD_GroupGetMembers`     | :white_check_mark: |              |       |
-| `MD_GroupGetUserGroups`  |                    |              |       |
-| `MD_GroupInit`           | :white_check_mark: |              |       |
-| `MD_GroupRemoveMember`   | :white_check_mark: |              |       |
-| `MD_GroupRename`         | :white_check_mark: |              |       |
-| `MD_GroupRenameMember`   |                    |              |       |
-| `MD_GroupSetUserGroups`  |                    |              |       |
-| `MD_GroupUpdate`         |                    |              |       |
-| `MD_GroupWrite`          |                    |              |       |
-
-## Account management functions
-
-| API                              |    Implemented     | Undocumented | Notes        |
-|----------------------------------|:------------------:|:------------:|--------------|
-| `MD_AddUser`                     |                    |              |              |
-| `MD_ChangeUser`                  |                    |              |              |
-| `MD_DeleteUser`                  |                    |              |              |
-| `MD_EraseAutoResp`               |                    |              |              |
-| `MD_FilterString`                |                    |              |              |
-| `MD_FilterUserInfo`              |                    |              |              |
-| `MD_FindClose`                   |                    |              |              |
-| `MD_FindFirst`                   |                    |              |              |
-| `MD_FindNext`                    |                    |              |              |
-| `MD_GetAccessWebConfig`          |                    |              |              |
-| `MD_GetAccessWorldClient`        |                    |              |              |
-| `MD_GetAddrBookParms`            |                    |              |              |
-| `MD_GetAllowAccess`              |                    |              |              |
-| `MD_GetAllowChangeViaEmail`      |                    |              |              |
-| `MD_GetAllowIMAPAccess`          |                    |              |              |
-| `MD_GetAllowPOPAccess`           |                    |              |              |
-| `MD_GetApplyQuotas`              |                    |              |              |
-| `MD_GetAutoDecode`               |                    |              |              |
-| `MD_GetAutoRespInfo`             | :white_check_mark: |              |              |
-| `MD_GetByAlias`                  |                    |              |              |
-| `MD_GetByEmail`                  | :white_check_mark: |              |              |
-| `MD_GetByFullName`               | :white_check_mark: |              |              |
-| `MD_GetByMailDir`                | :white_check_mark: |              |              |
-| `MD_GetByMailbox`                | :white_check_mark: |              |              |
-| `MD_GetCanModifyGAB`             |                    |              |              |
-| `MD_GetCreatePlaceholderEvents`  |                    |              |              |
-| `MD_GetDeclineRecurringRequests` |                    |              |              |
-| `MD_GetDirSize`                  |                    |              |              |
-| `MD_GetDomain`                   |                    |              |              |
-| `MD_GetEditAdvFwd`               |                    |              |              |
-| `MD_GetEditAutoResponder`        |                    |              |              |
-| `MD_GetEditEveryone`             |                    |              |              |
-| `MD_GetEditFullName`             |                    |              |              |
-| `MD_GetEditFwd`                  |                    |              |              |
-| `MD_GetEditIMAPRules`            |                    |              |              |
-| `MD_GetEditMailDir`              |                    |              |              |
-| `MD_GetEditMailRestrictions`     |                    |              |              |
-| `MD_GetEditMultiPOP`             |                    |              |              |
-| `MD_GetEditPassword`             |                    |              |              |
-| `MD_GetEditQuotas`               |                    |              |              |
-| `MD_GetEmail`                    |                    |              |              |
-| `MD_GetEnableActiveSync`         | :white_check_mark: | :red_circle: |              |
-| `MD_GetEnableMultiPOP`           |                    |              |              |
-| `MD_GetFileCount`                | :white_check_mark: |              |              |
-| `MD_GetForwardingInfo`           | :white_check_mark: |              |              |
-| `MD_GetFree`                     | :white_check_mark: |              |              |
-| `MD_GetFullName`                 |                    |              |              |
-| `MD_GetHideFromEveryone`         |                    |              |              |
-| `MD_GetIsAdmin`                  | :white_check_mark: |              |              |
-| `MD_GetIsDomainAdmin`            | :white_check_mark: | :red_circle: |              |
-| `MD_GetIsForwarding`             |                    |              |              |
-| `MD_GetKeepForwardedMail`        |                    |              |              |
-| `MD_GetMailDir`                  |                    |              |              |
-| `MD_GetMailFormat`               |                    |              |              |
-| `MD_GetMailRestrictions`         |                    |              |              |
-| `MD_GetMailbox`                  |                    |              |              |
-| `MD_GetMaxDiskSpace`             |                    |              |              |
-| `MD_GetMaxMessageCount`          |                    |              |              |
-| `MD_GetMultiPOPMaxMessageAge`    |                    |              |              |
-| `MD_GetMultiPOPMaxMessageSize`   |                    |              |              |
-| `MD_GetPassword`                 |                    |              |              |
-| `MD_GetProcessCalendarRequests`  |                    |              |              |
-| `MD_GetPruningFlags`             | :white_check_mark: |              |              |
-| `MD_GetQuotaCounts`              |                    |              |              |
-| `MD_GetUseDefaultPruning`        |                    |              |              |
-| `MD_GetUserInfo`                 | :white_check_mark: |              |              |
-| `MD_GetWebConfigBit`             |                    |              |              |
-| `MD_InitUserInfo`                | :white_check_mark: |              |              |
-| `MD_IsDynamicPasswordStr`        |                    |              |              |
-| `MD_IsSecurePasswordStr`         |                    |              |              |
-| `MD_LogonUser`                   | :white_check_mark: |              |              |
-| `MD_RestrictInboundMail`         |                    |              |              |
-| `MD_RestrictOutboundMail`        |                    |              |              |
-| `MD_SetAccessType`               |                    |              |              |
-| `MD_SetAccessWebConfig`          |                    |              |              |
-| `MD_SetAccessWorldClient`        |                    |              |              |
-| `MD_SetAddrBookParms`            |                    |              |              |
-| `MD_SetAllowAccess`              |                    |              |              |
-| `MD_SetAllowChangeViaEmail`      |                    |              |              |
-| `MD_SetApplyQuotas`              |                    |              |              |
-| `MD_SetAutoDecode`               |                    |              |              |
-| `MD_SetAutoRespInfo`             |                    |              |              |
-| `MD_SetCanModifyGAB`             | :white_check_mark: |              | *deprecated* |
-| `MD_SetCreatePlaceholderEvents`  |                    |              |              |
-| `MD_SetDeclineRecurringRequests` |                    |              |              |
-| `MD_SetDomain`                   |                    |              |              |
-| `MD_SetEditAdvFwd`               |                    |              |              |
-| `MD_SetEditAutoResponder`        |                    |              |              |
-| `MD_SetEditEveryone`             |                    |              |              |
-| `MD_SetEditFullName`             |                    |              |              |
-| `MD_SetEditFwd`                  |                    |              |              |
-| `MD_SetEditIMAPRules`            |                    |              |              |
-| `MD_SetEditMailDir`              |                    |              |              |
-| `MD_SetEditMailRestrictions`     |                    |              |              |
-| `MD_SetEditMultiPOP`             |                    |              |              |
-| `MD_SetEditPassword`             |                    |              |              |
-| `MD_SetEditQuotas`               |                    |              |              |
-| `MD_SetEnableMultiPOP`           |                    |              |              |
-| `MD_SetForwardingInfo`           |                    |              |              |
-| `MD_SetFullName`                 |                    |              |              |
-| `MD_SetHideFromEveryone`         |                    |              |              |
-| `MD_SetInboundMailRestrictions`  |                    |              |              |
-| `MD_SetIsAdmin`                  |                    |              |              |
-| `MD_SetIsDomainAdmin`            | :white_check_mark: | :red_circle: |              |
-| `MD_SetIsForwarding`             |                    |              |              |
-| `MD_SetKeepForwardedMail`        |                    |              |              |
-| `MD_SetMailDir`                  |                    |              |              |
-| `MD_SetMailFormat`               |                    |              |              |
-| `MD_SetMailRestrictions`         |                    |              |              |
-| `MD_SetMailbox`                  |                    |              |              |
-| `MD_SetMaxDiskSpace`             |                    |              |              |
-| `MD_SetMaxMessageCount`          |                    |              |              |
-| `MD_SetMultiPOPMaxMessageAge`    |                    |              |              |
-| `MD_SetMultiPOPMaxMessageSize`   |                    |              |              |
-| `MD_SetOutboundMailRestrictions` |                    |              |              |
-| `MD_SetPassword`                 |                    |              |              |
-| `MD_SetProcessCalendarRequests`  |                    |              |              |
-| `MD_SetPruningFlags`             |                    |              |              |
-| `MD_SetUseDefaultPruning`        |                    |              |              |
-| `MD_SetUserInfo`                 |                    |              |              |
-| `MD_SetWebConfigBit`             |                    |              |              |
-| `MD_UpdateQuotaCounts`           |                    |              |              |
-| `MD_UserCount`                   | :white_check_mark: |              |              |
-| `MD_UserExists`                  | :white_check_mark: |              |              |
-| `MD_ValidateUser`                | :white_check_mark: |              |              |
-| `MD_VerifyUserInfo`              | :white_check_mark: |              |              |
-
-## IMAP folder and rule management functions
-
-| API                            | Implemented | Undocumented | Notes |
-|--------------------------------|:-----------:|:------------:|-------|
-| `MD_AddRule`                   |             |              |       |
-| `MD_ChangeRule`                |             |              |       |
-| `MD_CreateIMAPFolder`          |             |              |       |
-| `MD_DeleteRule`                |             |              |       |
-| `MD_FindFirstRule`             |             |              |       |
-| `MD_FindNextRule`              |             |              |       |
-| `MD_GetEditIMAPRules`          |             |              |       |
-| `MD_GetIMAPFolders`            |             |              |       |
-| `MD_GetPublicIMAPFolderAccess` |             |              |       |
-| `MD_PublicIMAPFolderACLRemove` |             |              |       |
-| `MD_PublicIMAPFolderACLUpdate` |             |              |       |
-| `MD_ReadRule`                  |             |              |       |
-| `MD_RuleStringToRuleStruct`    |             |              |       |
-| `MD_RuleStructToRuleString`    |             |              |       |
-| `MD_SetEditIMAPRules`          |             |              |       |
-
-## Mailing list management functions
-
-| API                           |    Implemented     | Undocumented | Notes |
-|-------------------------------|:------------------:|:------------:|-------|
-| `MD_ClearListSettingsCache`   | :white_check_mark: |              |       |
-| `MD_DeleteList`               | :white_check_mark: |              |       |
-| `MD_InitListInfo`             | :white_check_mark: |              |       |
-| `MD_ListRemoveFromAll`        |                    |              |       |
-| `MD_ListAM`                   |                    |              |       |
-| `MD_ListAddMember`            |                    |              |       |
-| `MD_ListAllowExpn`            |                    |              |       |
-| `MD_ListAllowSubscribe`       |                    |              |       |
-| `MD_ListAllowUnsubscribe`     |                    |              |       |
-| `MD_ListApplyFooter`          |                    |              |       |
-| `MD_ListApplyHeader`          |                    |              |       |
-| `MD_ListArchiveCatalog`       |                    |              |       |
-| `MD_ListArchiveDigest`        |                    |              |       |
-| `MD_ListAuthAutoSubscribe`    |                    |              |       |
-| `MD_ListAuthSubscribe`        |                    |              |       |
-| `MD_ListAuthUnsubscribe`      |                    |              |       |
-| `MD_ListAuthUnsubscribe`      |                    |              |       |
-| `MD_ListAutoPrune`            |                    |              |       |
-| `MD_ListCrackMessage`         |                    |              |       |
-| `MD_ListDefaultMode`          |                    |              |       |
-| `MD_ListDigestMBF`            |                    |              |       |
-| `MD_ListEnableDigest`         |                    |              |       |
-| `MD_ListForceDigestUse`       |                    |              |       |
-| `MD_ListForceUniqueID`        |                    |              |       |
-| `MD_ListGetCount`             | :white_check_mark: | :red_circle: |       |
-| `MD_ListGetNames`             | :white_check_mark: | :red_circle: |       |
-| `MD_ListIgnoreRcptErrors`     |                    |              |       |
-| `MD_ListInformNonMember`      |                    |              |       |
-| `MD_ListInsertCaption`        |                    |              |       |
-| `MD_ListIsMember`             |                    |              |       |
-| `MD_ListKillFile`             |                    |              |       |
-| `MD_ListMaxLineCount`         |                    |              |       |
-| `MD_ListMaxMembers`           |                    |              |       |
-| `MD_ListMaxMessageCount`      |                    |              |       |
-| `MD_ListMaxMessageSize`       |                    |              |       |
-| `MD_ListMemberCount`          |                    |              |       |
-| `MD_ListModerated`            |                    |              |       |
-| `MD_ListMsgTooBigNote`        |                    |              |       |
-| `MD_ListNameInSubject`        |                    |              |       |
-| `MD_ListNotificationAddress`  |                    |              |       |
-| `MD_ListPM`                   |                    |              |       |
-| `MD_ListPasswordPost`         |                    |              |       |
-| `MD_ListPassword`             |                    |              |       |
-| `MD_ListPrecedenceLevel`      |                    |              |       |
-| `MD_ListPrivate`              |                    |              |       |
-| `MD_ListPublicFolderName`     |                    |              |       |
-| `MD_ListRemoteHost`           |                    |              |       |
-| `MD_ListRemoveMember`         |                    |              |       |
-| `MD_ListReplyAddress`         |                    |              |       |
-| `MD_ListRouteMessage`         |                    |              |       |
-| `MD_ListRoutingLimit`         |                    |              |       |
-| `MD_ListSendStatusMessages`   |                    |              |       |
-| `MD_ListSendSubAuth`          |                    |              |       |
-| `MD_ListSendUnSubAuth`        |                    |              |       |
-| `MD_ListSetDigest`            |                    |              |       |
-| `MD_ListSetNomail`            |                    |              |       |
-| `MD_ListSetRealName`          |                    |              |       |
-| `MD_ListSubscribeNote`        |                    |              |       |
-| `MD_ListSuppress`             |                    |              |       |
-| `MD_ListSyncWithPublicFolder` |                    |              |       |
-| `MD_ListThreadNumbInSubject`  |                    |              |       |
-| `MD_ListUnsubscribeNote`      |                    |              |       |
-| `MD_ListUseListName`          |                    |              |       |
-| `MD_ListUseMemberNames`       |                    |              |       |
-| `MD_ListUsePublicFolder`      |                    |              |       |
-| `MD_ListWelcomeFile`          |                    |              |       |
-| `MD_ListWriteMember`          |                    |              |       |
-| `MD_VerifyListInfo`           |                    |              |       |
-| `MD_WriteList`                |                    |              |       |
-
-## Gateway related functions
-
-| API                     |    Implemented     | Undocumented | Notes                   |
-|-------------------------|:------------------:|:------------:|-------------------------|
-| `MD_DeleteGateway`      | :white_check_mark: |              | should return *boolean* |
-| `MD_GatewayLicenseFull` | :white_check_mark: | :red_circle: |                         |
-| `MD_GetGatewayCount`    | :white_check_mark: |              |                         |
-| `MD_GetGatewayNames`    | :white_check_mark: |              |                         |
-| `MD_InitGatewayInfo`    | :white_check_mark: |              |                         |
-| `MD_VerifyGatewayInfo`  |                    |              |                         |
-| `MD_WriteGateway`       |                    |              |                         |
-
-## Alias related functions
-
-| API                   |    Implemented     | Undocumented | Notes |
-|-----------------------|:------------------:|:------------:|-------|
-| `MD_CreateAlias`      | :white_check_mark: |              |       |
-| `MD_DeleteAlias`      | :white_check_mark: |              |       |
-| `MD_DeleteAllAliases` | :white_check_mark: |              |       |
-
-## Clustering
-
-| API                            |    Implemented     | Undocumented | Notes |
-|--------------------------------|:------------------:|:------------:|-------|
-| `MD_ClusterGetEnabled`         | :white_check_mark: | :red_circle: |       |
-| `MD_ClusterGetLocalServerGUID` | :white_check_mark: | :red_circle: |       |
-| `MD_ClusterLocalNodeIsPrimary` | :white_check_mark: | :red_circle: |       |
+---
+[Home](Home)
