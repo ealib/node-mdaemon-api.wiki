@@ -32,6 +32,8 @@ Enumerate the Node.js-visible symbols with their type:
 
 ```js
 
+const md = require('node-mdaemon-api');
+
 Object.getOwnPropertyNames(md).forEach(name => {
     const t = typeof md[name];
     console.log(`- ${name}: ${t}`);
