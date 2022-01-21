@@ -8,9 +8,18 @@ more are not yet implemented.
 
 ## How to find out what is available
 
-A status document quickly becomes obsolete. So it was decided to provide
-instructions for finding out what `node-mdaemon-api` does directly via
-Node.js.
+### TypeScript declaration file
+
+In general, what is documented in the *TypeScript declaration file* is
+what is implemented and available in `node-mdaemon-api`.
+
+The *TypeScript declaration file* isa available online
+[here](https://github.com/ealib/node-mdaemon-api/blob/main/index.d.ts).
+
+### Inspec the very `node-mdaemon-api`
+
+Instructions for finding out what `node-mdaemon-api` does directly via
+Node.js itself.
 
 We assume that the package `node-mdaemon-api` has already been installed
 (with npm or yarn):
@@ -35,146 +44,156 @@ Welcome to Node.js v16.13.1.
 Type ".help" for more information.
 > const md = require('node-mdaemon-api');
 undefined
-> md
-{
-  isBadHandle: [Function (anonymous)],
-  getMdInfo: [Function (anonymous)],
-  getModuleInfo: [Function (anonymous)],
-  login: [Function (anonymous)],
-  loginSync: [Function (anonymous)],
-  readDomainGatewaysSync: [Function (anonymous)],
-  readDomainGateways: [Function (anonymous)],
-  readDomainsSync: [Function (anonymous)],
-  readDomains: [Function (anonymous)],
-  readMailingListsSync: [Function (anonymous)],
-  readMailingLists: [Function (anonymous)],
-  readUserGroupsSync: [Function (anonymous)],
-  readUserGroups: [Function (anonymous)],
-  readUserTemplatesSync: [Function (anonymous)],
-  readUserTemplates: [Function (anonymous)],
-  readUsersSync: [Function (anonymous)],
-  readUsers: [Function (anonymous)],
-  MD_CalGetDefaultFolder: [Function (anonymous)],
-  MD_ContactGetDefaultFolder: [Function (anonymous)],
-  MD_DocumentCopyDocument: [Function (anonymous)],
-  MD_DocumentCopyFileIntoFolder: [Function (anonymous)],
-  MD_DocumentDeleteDocument: [Function (anonymous)],
-  MD_DocumentFreeItem: [Function (anonymous)],
-  MD_DocumentGetDefaultFolder: [Function (anonymous)],
-  MD_DocumentGetFileName: [Function (anonymous)],
-  MD_DocumentGetFileSize: [Function (anonymous)],
-  MD_DocumentGetId: [Function (anonymous)],
-  MD_DocumentGetItem: [Function (anonymous)],
-  MD_DocumentGetModifiedBy: [Function (anonymous)],
-  MD_DocumentGetModifiedTime: [Function (anonymous)],
-  MD_NoteGetDefaultFolder: [Function (anonymous)],
-  MD_TaskGetDefaultFolder: [Function (anonymous)],
-  MD_ClearListSettingsCache: [Function (anonymous)],
-  MD_DeleteList: [Function (anonymous)],
-  MD_InitListInfo: [Function (anonymous)],
-  MD_ListExists: [Function (anonymous)],
-  MD_ListGetCount: [Function (anonymous)],
-  MD_ListGetNames: [Function (anonymous)],
-  MD_AppPasswordGetCount: [Function (anonymous)],
-  MD_ClearSettingsCache: [Function (anonymous)],
-  MD_ClusterGetEnabled: [Function (anonymous)],
-  MD_ClusterGetLocalNodeId: [Function (anonymous)],
-  MD_ClusterGetLocalServerGUID: [Function (anonymous)],
-  MD_ClusterGetLocalServerId: [Function (anonymous)],
-  MD_ClusterGetNodeId: [Function (anonymous)],
-  MD_ClusterGetPrimaryComputerName: [Function (anonymous)],
-  MD_ClusterGetServerGUID: [Function (anonymous)],
-  MD_ClusterGetServerId: [Function (anonymous)],
-  MD_ClusterLocalNodeIsPrimary: [Function (anonymous)],
-  MD_CreateAlias: [Function (anonymous)],
-  MD_CreateFileName: [Function (anonymous)],
-  MD_DeleteAlias: [Function (anonymous)],
-  MD_DeleteAllAliases: [Function (anonymous)],
-  MD_DeleteDomain: [Function (anonymous)],
-  MD_DeleteGateway: [Function (anonymous)],
-  MD_FlagReloadUsers: [Function (anonymous)],
-  MD_GatewayLicenseFull: [Function (anonymous)],
-  MD_GetAppDir: [Function (anonymous)],
-  MD_GetByAlias: [Function (anonymous)],
-  MD_GetByEmail: [Function (anonymous)],
-  MD_GetByFullName: [Function (anonymous)],
-  MD_GetByMailDir: [Function (anonymous)],
-  MD_GetByMailbox: [Function (anonymous)],
-  MD_GetDBPath: [Function (anonymous)],
-  MD_GetDirSize: [Function (anonymous)],
-  MD_GetDomainCount: [Function (anonymous)],
-  MD_GetDomainNameUsingIP: [Function (anonymous)],
-  MD_GetDomainNames: [Function (anonymous)],
-  MD_GetDomainsGAB: [Function (anonymous)],
-  MD_GetEmail: [Function (anonymous)],
-  MD_GetFileCount: [Function (anonymous)],
-  MD_GetForwardingInfo: [Function (anonymous)],
-  MD_GetFree: [Function (anonymous)],
-  MD_GetGatewayCount: [Function (anonymous)],
-  MD_GetGatewayNames: [Function (anonymous)],
-  MD_GetIsAdmin: [Function (anonymous)],
-  MD_GetIsDomainAdmin: [Function (anonymous)],
-  MD_GetLicensesUsed: [Function (anonymous)],
-  MD_GetPassword: [Function (anonymous)],
-  MD_GetPruningFlags: [Function (anonymous)],
-  MD_GetSharedUserInfo: [Function (anonymous)],
-  MD_GetUserInfo: [Function (anonymous)],
-  MD_GroupAddMember: [Function (anonymous)],
-  MD_GroupClearCache: [Function (anonymous)],
-  MD_GroupCreate: [Function (anonymous)],
-  MD_GroupDelete: [Function (anonymous)],
-  MD_GroupExists: [Function (anonymous)],
-  MD_GroupFindMember: [Function (anonymous)],
-  MD_GroupGetAll: [Function (anonymous)],
-  MD_GroupGetAllWithDesc: [Function (anonymous)],
-  MD_GroupGetCount: [Function (anonymous)],
-  MD_GroupGetMembers: [Function (anonymous)],
-  MD_GroupGetUserGroups: [Function (anonymous)],
-  MD_GroupInit: [Function (anonymous)],
-  MD_GroupRemoveMember: [Function (anonymous)],
-  MD_GroupRename: [Function (anonymous)],
-  MD_GroupRenameMember: [Function (anonymous)],
-  MD_InitDomainInfo: [Function (anonymous)],
-  MD_InitGatewayInfo: [Function (anonymous)],
-  MD_InitMessageInfo: [Function (anonymous)],
-  MD_InitUserInfo: [Function (anonymous)],
-  MD_InvalidateAliases: [Function (anonymous)],
-  MD_InvalidateBadPasswords: [Function (anonymous)],
-  MD_InvalidateLANIPs: [Function (anonymous)],
-  MD_IsAVLicenseTooSmall: [Function (anonymous)],
-  MD_IsDBConnected: [Function (anonymous)],
-  MD_IsLicenseActive: [Function (anonymous)],
-  MD_IsProVersion: [Function (anonymous)],
-  MD_IsTrialVersion: [Function (anonymous)],
-  MD_IsValidAlias: [Function (anonymous)],
-  MD_LogonUser: [Function (anonymous)],
-  MD_RegisterWindow: [Function (anonymous)],
-  MD_ReloadUsers: [Function (anonymous)],
-  MD_RenameDomain: [Function (anonymous)],
-  MD_SendInstantMessage: [Function (anonymous)],
-  MD_SetIsDomainAdmin: [Function (anonymous)],
-  MD_SpoolMessage: [Function (anonymous)],
-  MD_UnregisterWindow: [Function (anonymous)],
-  MD_UpdateSuppressList: [Function (anonymous)],
-  MD_UserCount: [Function (anonymous)],
-  MD_UserExists: [Function (anonymous)],
-  MD_UserLicenseFull: [Function (anonymous)],
-  MD_ValidateUser: [Function (anonymous)],
-  MD_ValidateUserEx: [Function (anonymous)],
-  MD_VerifyAccountDB: [Function (anonymous)],
-  MD_VerifyDomainInfo: [Function (anonymous)],
-  MD_VerifyMessageInfo: [Function (anonymous)],
-  MD_VerifyUserInfo: [Function (anonymous)],
-  MD_WriteDomain: [Function (anonymous)]
-}
+> Object.getOwnPropertyNames(md).forEach(name => {
+    const t = typeof md[name];
+    console.log(`- ${name}: ${t}`);
+});
+- isBadHandle: function
+- getMdInfo: function
+- getModuleInfo: function
+- login: function
+- loginSync: function
+- readDomainGatewaysSync: function
+- readDomainGateways: function
+- readDomainsSync: function
+- readDomains: function
+- readMailingListsSync: function
+- readMailingLists: function
+- readUserGroupsSync: function
+- readUserGroups: function
+- readUserTemplatesSync: function
+- readUserTemplates: function
+- readUsersSync: function
+- readUsers: function
+- isReady: boolean
+- mdAppPath: string
+- version: string
+- versions: object
+- versionsMatch: boolean
+- MD_CalGetDefaultFolder: function
+- MD_ContactGetDefaultFolder: function
+- MD_DocumentCopyDocument: function
+- MD_DocumentCopyFileIntoFolder: function
+- MD_DocumentDeleteDocument: function
+- MD_DocumentFreeItem: function
+- MD_DocumentGetDefaultFolder: function
+- MD_DocumentGetFileName: function
+- MD_DocumentGetFileSize: function
+- MD_DocumentGetId: function
+- MD_DocumentGetItem: function
+- MD_DocumentGetModifiedBy: function
+- MD_DocumentGetModifiedTime: function
+- MD_DocumentRenameDocument: function
+- MD_NoteGetDefaultFolder: function
+- MD_TaskGetDefaultFolder: function
+- MD_ClearListSettingsCache: function
+- MD_DeleteList: function
+- MD_InitListInfo: function
+- MD_ListExists: function
+- MD_ListGetCount: function
+- MD_ListGetNames: function
+- MD_AppPasswordGetCount: function
+- MD_ClearSettingsCache: function
+- MD_ClusterGetEnabled: function
+- MD_ClusterGetLocalNodeId: function
+- MD_ClusterGetLocalServerGUID: function
+- MD_ClusterGetLocalServerId: function
+- MD_ClusterGetNodeId: function
+- MD_ClusterGetPrimaryComputerName: function
+- MD_ClusterGetServerGUID: function
+- MD_ClusterGetServerId: function
+- MD_ClusterLocalNodeIsPrimary: function
+- MD_CreateAlias: function
+- MD_CreateFileName: function
+- MD_CreateUserIMAPFolder: function
+- MD_DeleteAlias: function
+- MD_DeleteAllAliases: function
+- MD_DeleteDomain: function
+- MD_DeleteGateway: function
+- MD_FlagReloadUsers: function
+- MD_GatewayLicenseFull: function
+- MD_GetAppDir: function
+- MD_GetByAlias: function
+- MD_GetByEmail: function
+- MD_GetByFullName: function
+- MD_GetByMailDir: function
+- MD_GetByMailbox: function
+- MD_GetDBPath: function
+- MD_GetDirSize: function
+- MD_GetDomainCount: function
+- MD_GetDomainNameUsingIP: function
+- MD_GetDomainNames: function
+- MD_GetDomainsGAB: function
+- MD_GetEmail: function
+- MD_GetFileCount: function
+- MD_GetForwardingInfo: function
+- MD_GetFree: function
+- MD_GetGatewayCount: function
+- MD_GetGatewayNames: function
+- MD_GetIsAdmin: function
+- MD_GetIsDomainAdmin: function
+- MD_GetLicensesUsed: function
+- MD_GetPassword: function
+- MD_GetPruningFlags: function
+- MD_GetSharedDomainInfo: function
+- MD_GetSharedUserInfo: function
+- MD_GetUserInfo: function
+- MD_GroupAddMember: function
+- MD_GroupClearCache: function
+- MD_GroupCreate: function
+- MD_GroupDelete: function
+- MD_GroupExists: function
+- MD_GroupFindMember: function
+- MD_GroupGetAll: function
+- MD_GroupGetAllWithDesc: function
+- MD_GroupGetCount: function
+- MD_GroupGetMembers: function
+- MD_GroupGetUserGroups: function
+- MD_GroupInit: function
+- MD_GroupRemoveMember: function
+- MD_GroupRename: function
+- MD_GroupRenameMember: function
+- MD_InitDomainInfo: function
+- MD_InitGatewayInfo: function
+- MD_InitMessageInfo: function
+- MD_InitUserInfo: function
+- MD_InvalidateAliases: function
+- MD_InvalidateBadPasswords: function
+- MD_InvalidateLANIPs: function
+- MD_IsAVLicenseTooSmall: function
+- MD_IsDBConnected: function
+- MD_IsLicenseActive: function
+- MD_IsProVersion: function
+- MD_IsTrialVersion: function
+- MD_IsValidAlias: function
+- MD_LogonUser: function
+- MD_RegisterWindow: function
+- MD_ReloadUsers: function
+- MD_RenameDomain: function
+- MD_SendInstantMessage: function
+- MD_SetIsDomainAdmin: function
+- MD_SpoolMessage: function
+- MD_TemplateDelete: function
+- MD_TemplateExists: function
+- MD_TemplateGetAll: function
+- MD_TemplateGetFlags: function
+- MD_TemplateRename: function
+- MD_TemplateSetFlags: function
+- MD_TranslateAlias: function
+- MD_UnregisterWindow: function
+- MD_UpdateSuppressList: function
+- MD_UserCount: function
+- MD_UserExists: function
+- MD_UserLicenseFull: function
+- MD_ValidateUser: function
+- MD_ValidateUserEx: function
+- MD_VerifyAccountDB: function
+- MD_VerifyDomainInfo: function
+- MD_VerifyMessageInfo: function
+- MD_VerifyUserInfo: function
+- MD_WriteDomain: function
+undefined
 >
-```
-
-- **to exclude all functions**, use
-
-```js
-> > Object.getOwnPropertyNames(md).filter(n => typeof md[n] !== 'function');
-[ 'isReady', 'mdAppPath', 'version', 'versions', 'versionsMatch' ]
 ```
 
 ---
