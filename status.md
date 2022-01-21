@@ -13,10 +13,10 @@ more are not yet implemented.
 In general, what is documented in the *TypeScript declaration file* is
 what is implemented and available in `node-mdaemon-api`.
 
-The *TypeScript declaration file* isa available online
+The *TypeScript declaration file* is available online
 [here](https://github.com/ealib/node-mdaemon-api/blob/main/index.d.ts).
 
-### Inspec the very `node-mdaemon-api`
+### Inspect the very `node-mdaemon-api`
 
 Instructions for finding out what `node-mdaemon-api` does directly via
 Node.js itself.
