@@ -28,9 +28,18 @@ We assume that the package `node-mdaemon-api` has already been installed
 
 Launch Node.js and load the package `node-mdaemon-api`. Finally:
 
-- **to find all exported properties**, simply try to print the constant
-  (`md` in the example below, from version 21.5.1-alpha.1) you loaded
-  the package in.
+Enumerate the Node.js-visible symbols with their type:
+
+```js
+
+Object.getOwnPropertyNames(md).forEach(name => {
+    const t = typeof md[name];
+    console.log(`- ${name}: ${t}`);
+});
+
+```
+
+#### Example
 
 ```dos
 
