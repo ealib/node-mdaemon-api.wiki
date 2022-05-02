@@ -2,8 +2,9 @@
 
 > Updated for version 21.5.2-alpha.12
 
-- [MDaemon's SDK](md-sdk)
+- [Changelog](changelog)
 - [APIs implementation status](status)
+- [MDaemon's SDK](md-sdk)
 
 ---
 > MDaemon is copyright © 1996-2022 [MDaemon Technologies Ltd.](https://www.altn.com/Company/)
