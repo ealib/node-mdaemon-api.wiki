@@ -4,8 +4,15 @@
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 21.5.2-alpha.13 - 2022-05-xx
+## 21.5.2-alpha.13 - 2022-05-07
 
+* fix enums in TypeScript file
+* implement MD_ListAddMember
+* implement MD_ListAllowSubscribe
+* implement MD_ListArchiveCatalog
+* implement MD_ListDefaultMode
+* implement MD_ListEnabled
+* implement MD_ListGetPathName
 * move changelog from package to wiki
 
 ## 21.5.2-alpha.12 - 2022-04-30
