@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Please, not that only *some* functions available in the official
+Please, not that only _some_ functions available in the official
 MDaemon® SDK are available to Node.js via `node-mdaemon-api`, but many
 more are not yet implemented.
 
@@ -10,10 +10,10 @@ more are not yet implemented.
 
 ### TypeScript declaration file
 
-In general, what is documented in the *TypeScript declaration file* is
+In general, what is documented in the _TypeScript declaration file_ is
 what is implemented and available in `node-mdaemon-api`.
 
-The *TypeScript declaration file* is available online
+The _TypeScript declaration file_ is available online
 [here](https://github.com/ealib/node-mdaemon-api/blob/main/index.d.ts).
 
 ### Inspect the very `node-mdaemon-api`
@@ -31,14 +31,12 @@ Launch Node.js and load the package `node-mdaemon-api`. Finally:
 Enumerate the Node.js-visible symbols with their type:
 
 ```js
+const md = require("node-mdaemon-api");
 
-const md = require('node-mdaemon-api');
-
-Object.getOwnPropertyNames(md).forEach(name => {
-    const t = typeof md[name];
-    console.log(`- ${name}: ${t}`);
+Object.getOwnPropertyNames(md).forEach((name) => {
+  const t = typeof md[name];
+  console.log(`- ${name}: ${t}`);
 });
-
 ```
 
 ## Exports
@@ -89,11 +87,17 @@ Object.getOwnPropertyNames(md).forEach(name => {
 |        `MD_ClearListSettingsCache` | function |
 |                    `MD_DeleteList` | function |
 |                  `MD_InitListInfo` | function |
+|                 `MD_ListAddMember` | function |
 |                 `MD_ListAllowExpn` | function |
+|            `MD_ListAllowSubscribe` | function |
+|            `MD_ListArchiveCatalog` | function |
 |              `MD_ListCrackMessage` | function |
+|               `MD_ListDefaultMode` | function |
+|                   `MD_ListEnabled` | function |
 |                    `MD_ListExists` | function |
 |                  `MD_ListGetCount` | function |
 |                  `MD_ListGetNames` | function |
+|               `MD_ListGetPathName` | function |
 |                   `MD_ListPrivate` | function |
 |           `MD_AppPasswordGetCount` | function |
 |         `MD_GetRequireAppPassword` | function |
@@ -359,6 +363,9 @@ Object.getOwnPropertyNames(md).forEach(name => {
 |                                  `watchdogExists` | function |
 
 ---
+
 > MDaemon is copyright © 1996-2022 [MDaemon Technologies Ltd.](https://www.altn.com/Company/)
+
 ---
+
 [Home](Home)
