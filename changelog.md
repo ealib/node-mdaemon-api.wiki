@@ -4,6 +4,16 @@
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
+## 21.5.2-alpha.14 - 2022-05-14
+
+* implement MD_ListGetReminderPath
+* implement MD_ListInsertCaption
+* implement MD_ListIsMember
+* implement MD_ListMemberCount
+* implement MD_ListPrecedenceLevel
+* implement MD_ListRemoveFromAll
+* implement MD_ListRemoveMember
+
 ## 21.5.2-alpha.13 - 2022-05-07
 
 * fix enums in TypeScript file
