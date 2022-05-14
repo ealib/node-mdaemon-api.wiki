@@ -98,7 +98,14 @@ Object.getOwnPropertyNames(md).forEach((name) => {
 |                  `MD_ListGetCount` | function |
 |                  `MD_ListGetNames` | function |
 |               `MD_ListGetPathName` | function |
+|           `MD_ListGetReminderPath` | function |
+|             `MD_ListInsertCaption` | function |
+|                  `MD_ListIsMember` | function |
+|               `MD_ListMemberCount` | function |
+|           `MD_ListPrecedenceLevel` | function |
 |                   `MD_ListPrivate` | function |
+|             `MD_ListRemoveFromAll` | function |
+|              `MD_ListRemoveMember` | function |
 |           `MD_AppPasswordGetCount` | function |
 |         `MD_GetRequireAppPassword` | function |
 |         `MD_SetRequireAppPassword` | function |
