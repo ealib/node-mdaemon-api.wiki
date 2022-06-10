@@ -4,6 +4,14 @@
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
+## 21.5.2-alpha.15, 22.0.0-alpha.15 - 2022-06-xx
+
+* implement MD_GetListBoolKey
+* implement MD_GetListLongKey
+* implement MD_GetListStringKey
+* implement MD_ListDigestMBF
+* implement MD_ListModerated
+
 ## 21.5.2-alpha.14 - 2022-05-14
 
 * implement MD_ListGetReminderPath
