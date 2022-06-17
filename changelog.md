@@ -40,7 +40,7 @@
 * fix MD_GetFullName
 * fix MD_GetMailbox
 * fix MD_SetFullName
-* implement MD_GetAccessType (NEW)
+* implement MD_GetAccessType (**NEW**)
 * implement MD_GetAllowIMAPAccess
 * implement MD_GetEditIMAPRules
 * implement MD_GetExtractInbound
@@ -51,8 +51,8 @@
 * implement MD_ListCrackMessage
 * implement MD_ListPrivate
 * implement MD_SetAccessType
-* implement MD_SetAllowIMAPAccess (NEW)
-* implement MD_SetAllowPOPAccess (NEW)
+* implement MD_SetAllowIMAPAccess (**NEW**)
+* implement MD_SetAllowPOPAccess (**NEW**)
 * implement MD_SetDontExpirePassword
 * implement MD_SetEditIMAPRules
 * implement MD_SetEnableComAgent
