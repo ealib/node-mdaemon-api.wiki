@@ -12,6 +12,7 @@
 * implement MD_GroupCopy
 * implement MD_ListDigestMBF
 * implement MD_ListModerated
+* implement MD_ListUpdateDomain
 
 ## 21.5.2-alpha.14 - 2022-05-14
 
