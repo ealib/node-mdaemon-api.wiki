@@ -70,7 +70,7 @@ objectToMdTable('`sem` object', md.sem);
 ### Top level
 
 |                               Name | ES Type  |
-| ---------------------------------: | :------: |
+|-----------------------------------:|:--------:|
 |                      `isBadHandle` | function |
 |                        `getMdInfo` | function |
 |                    `getModuleInfo` | function |
@@ -112,6 +112,9 @@ objectToMdTable('`sem` object', md.sem);
 |          `MD_TaskGetDefaultFolder` | function |
 |        `MD_ClearListSettingsCache` | function |
 |                    `MD_DeleteList` | function |
+|                `MD_GetListBoolKey` | function |
+|                `MD_GetListLongKey` | function |
+|              `MD_GetListStringKey` | function |
 |                  `MD_InitListInfo` | function |
 |                 `MD_ListAddMember` | function |
 |                 `MD_ListAllowExpn` | function |
@@ -119,6 +122,7 @@ objectToMdTable('`sem` object', md.sem);
 |            `MD_ListArchiveCatalog` | function |
 |              `MD_ListCrackMessage` | function |
 |               `MD_ListDefaultMode` | function |
+|                 `MD_ListDigestMBF` | function |
 |                   `MD_ListEnabled` | function |
 |                    `MD_ListExists` | function |
 |                  `MD_ListGetCount` | function |
@@ -128,10 +132,13 @@ objectToMdTable('`sem` object', md.sem);
 |             `MD_ListInsertCaption` | function |
 |                  `MD_ListIsMember` | function |
 |               `MD_ListMemberCount` | function |
+|                 `MD_ListModerated` | function |
+|             `MD_ListMsgTooBigNote` | function |
 |           `MD_ListPrecedenceLevel` | function |
 |                   `MD_ListPrivate` | function |
 |             `MD_ListRemoveFromAll` | function |
 |              `MD_ListRemoveMember` | function |
+|              `MD_ListUpdateDomain` | function |
 |           `MD_AppPasswordGetCount` | function |
 |         `MD_GetRequireAppPassword` | function |
 |         `MD_SetRequireAppPassword` | function |
@@ -227,6 +234,7 @@ objectToMdTable('`sem` object', md.sem);
 |                   `MD_GetUserInfo` | function |
 |                `MD_GroupAddMember` | function |
 |               `MD_GroupClearCache` | function |
+|                     `MD_GroupCopy` | function |
 |                   `MD_GroupCreate` | function |
 |                   `MD_GroupDelete` | function |
 |                   `MD_GroupExists` | function |
@@ -322,7 +330,7 @@ objectToMdTable('`sem` object', md.sem);
 ### `sem` object
 
 |                                              Name | ES Type  |
-| ------------------------------------------------: | :------: |
+|--------------------------------------------------:|:--------:|
 |                               `runAclFileCleanup` | function |
 |                     `reloadActiveSyncUsersConfig` | function |
 |                               `reloadAliasConfig` | function |
