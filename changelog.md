@@ -4,7 +4,7 @@
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 22.0.0-alpha.15 - 2022-06-xx
+## 22.0.0-alpha.15 - 2022-06-18
 
 * implement MD_GetListBoolKey
 * implement MD_GetListLongKey
