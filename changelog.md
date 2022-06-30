@@ -28,8 +28,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement MD_ListWriteMember
 - implement MD_VerifyListInfo
 - implement MD_WriteList
-- implement readMailingList
-- implement readMailingListSync
+- implement readMailingList (*NEW*)
+- implement readMailingListSync (*NEW*)
 
 ## 22.0.0-alpha.15 - 2022-06-18
 
