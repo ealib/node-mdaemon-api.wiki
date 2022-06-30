@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement MD_ListSetReadOnly
 - implement MD_ListSetRealName
 - implement MD_ListSubscribeNote
+- implement MD_ListSuppressed
 - implement MD_ListUnsubscribeNote
 
 ## 22.0.0-alpha.15 - 2022-06-18
