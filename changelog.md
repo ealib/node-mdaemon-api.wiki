@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement MD_ListSetDigest
 - implement MD_ListSetNomail
 - implement MD_ListSetNormal
+- implement MD_ListSetReadOnly
 - implement MD_ListSubscribeNote
 - implement MD_ListUnsubscribeNote
 
