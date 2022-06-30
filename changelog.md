@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - implement MD_GetSharedListMemberInfo
 - implement MD_ListGetNamesByMember
+- implement MD_ListIsDBReady
 - implement MD_ListNotificationAddress
 - implement MD_ListPassword
 - implement MD_ListSetDigest
