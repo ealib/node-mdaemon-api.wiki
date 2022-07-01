@@ -71,23 +71,25 @@ objectToMdTable('`sem` object', md.sem);
 
 |                               Name | ES Type  |
 |-----------------------------------:|:--------:|
-|                      `isBadHandle` | function |
 |                        `getMdInfo` | function |
 |                    `getModuleInfo` | function |
+|                      `isBadHandle` | function |
 |                            `login` | function |
 |                        `loginSync` | function |
-|           `readDomainGatewaysSync` | function |
 |               `readDomainGateways` | function |
-|                  `readDomainsSync` | function |
+|           `readDomainGatewaysSync` | function |
 |                      `readDomains` | function |
-|             `readMailingListsSync` | function |
+|                  `readDomainsSync` | function |
+|                  `readMailingList` | function |
+|              `readMailingListSync` | function |
 |                 `readMailingLists` | function |
-|               `readUserGroupsSync` | function |
+|             `readMailingListsSync` | function |
 |                   `readUserGroups` | function |
-|            `readUserTemplatesSync` | function |
+|               `readUserGroupsSync` | function |
 |                `readUserTemplates` | function |
-|                    `readUsersSync` | function |
+|            `readUserTemplatesSync` | function |
 |                        `readUsers` | function |
+|                    `readUsersSync` | function |
 |                          `isReady` | boolean  |
 |                        `mdAppPath` |  string  |
 |                              `sem` |  object  |
@@ -126,19 +128,35 @@ objectToMdTable('`sem` object', md.sem);
 |                   `MD_ListEnabled` | function |
 |                    `MD_ListExists` | function |
 |                  `MD_ListGetCount` | function |
+|         `MD_ListGetLastAccessTime` | function |
 |                  `MD_ListGetNames` | function |
+|          `MD_ListGetNamesByMember` | function |
 |               `MD_ListGetPathName` | function |
 |           `MD_ListGetReminderPath` | function |
 |             `MD_ListInsertCaption` | function |
+|                 `MD_ListIsDBReady` | function |
 |                  `MD_ListIsMember` | function |
 |               `MD_ListMemberCount` | function |
 |                 `MD_ListModerated` | function |
 |             `MD_ListMsgTooBigNote` | function |
+|       `MD_ListNotificationAddress` | function |
+|                  `MD_ListPassword` | function |
 |           `MD_ListPrecedenceLevel` | function |
 |                   `MD_ListPrivate` | function |
 |             `MD_ListRemoveFromAll` | function |
 |              `MD_ListRemoveMember` | function |
+|                 `MD_ListSetDigest` | function |
+|                 `MD_ListSetNomail` | function |
+|                 `MD_ListSetNormal` | function |
+|               `MD_ListSetReadOnly` | function |
+|               `MD_ListSetRealName` | function |
+|             `MD_ListSubscribeNote` | function |
+|                `MD_ListSuppressed` | function |
+|           `MD_ListUnsubscribeNote` | function |
 |              `MD_ListUpdateDomain` | function |
+|               `MD_ListWriteMember` | function |
+|                `MD_VerifyListInfo` | function |
+|                     `MD_WriteList` | function |
 |           `MD_AppPasswordGetCount` | function |
 |         `MD_GetRequireAppPassword` | function |
 |         `MD_SetRequireAppPassword` | function |
@@ -226,6 +244,7 @@ objectToMdTable('`sem` object', md.sem);
 |                `MD_GetQuotaCounts` | function |
 |                 `MD_GetRequireTFA` | function |
 |           `MD_GetSharedDomainInfo` | function |
+|       `MD_GetSharedListMemberInfo` | function |
 |             `MD_GetSharedUserInfo` | function |
 |              `MD_GetSignatureFile` | function |
 |              `MD_GetSubAddressing` | function |
@@ -402,6 +421,8 @@ objectToMdTable('`sem` object', md.sem);
 |                                  `reloadUserList` | function |
 |                                  `createWatchdog` | function |
 |                                  `watchdogExists` | function |
+
+
 
 ---
 
