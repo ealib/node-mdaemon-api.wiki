@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
+## 22.0.1-alpha.17 - *unreleased*
+
+- implement MD_PostAppMessage
+- implement MD_SendAppMessage
+- implement MD_SetNotificationFlag
+
 ## 22.0.0-alpha.16 - 2022-07-01
 
 ### Added
