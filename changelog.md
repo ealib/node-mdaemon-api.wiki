@@ -10,6 +10,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## 22.0.2-alpha.17 - *unreleased*
 
+### Added
+
+- implement MD_IsDynamicPasswordStr
 - implement MD_IsSecurePasswordStr
 - implement MD_IsSystemAddress
 - implement MD_PostAppMessage
