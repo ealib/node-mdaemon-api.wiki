@@ -20,6 +20,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement MD_SendAppMessage
 - implement MD_SetNotificationFlag
 
+### Changed
+
+- small optimisation in MD_CreateAlias
+- small optimisation in MD_DeleteAlias
+- small optimisation in MD_DeleteAllAliases
+- small optimisation in MD_InvalidateAliases
+- small optimisation in MD_IsValidAlias
+- small optimisation in MD_TranslateAlias
+
 ## 22.0.0-alpha.16 - 2022-07-01
 
 ### Added
