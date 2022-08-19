@@ -20,6 +20,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement MD_ListReplaceMember
 - implement MD_PostAppMessage
 - implement MD_SendAppMessage
+- implement MD_SetGhostCount
 - implement MD_SetNotificationFlag
 - implement MD_StripSubAddressedPath
 
