@@ -12,8 +12,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
-- *tba*
+- implement MD_AppPasswordDelete
 
+## Changed
+
+- build with MDaemon 22.0.2 headers
+- build with Node.js 16.17.0 headers
+
+### Fixed
+
+- fix MD_InvalidateAliases
+  
 ## 22.0.2-alpha.17 - 2022-08-19
 
 ### Added
