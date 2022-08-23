@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 22.0.2-alpha.18 - *unreleased*
+## 22.0.2-alpha.18 - 2022-08-23
 
 ### Added
 

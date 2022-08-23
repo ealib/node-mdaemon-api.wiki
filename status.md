@@ -66,9 +66,9 @@ objectToMdTable('Top level', md);
 objectToMdTable('`sem` object', md.sem);
 ```
 
-## v22.0.2-alpha.17 Exports
+## v22.0.2-alpha.18 Exports
 
-### Top level (285)
+### Top level (295)
 
 |Name|ES Type|
 |---:|:-----:|
@@ -159,7 +159,14 @@ objectToMdTable('`sem` object', md.sem);
 |`MD_ListWriteMember`|function|
 |`MD_VerifyListInfo`|function|
 |`MD_WriteList`|function|
+|`MD_AppPasswordCreate`|function|
+|`MD_AppPasswordDelete`|function|
+|`MD_AppPasswordDeleteAll`|function|
+|`MD_AppPasswordGetAll`|function|
+|`MD_AppPasswordGetByID`|function|
 |`MD_AppPasswordGetCount`|function|
+|`MD_AppPasswordRename`|function|
+|`MD_AppPasswordValidate`|function|
 |`MD_GetRequireAppPassword`|function|
 |`MD_SetRequireAppPassword`|function|
 |`MD_AttachmentLinkingDelete`|function|
@@ -211,6 +218,8 @@ objectToMdTable('`sem` object', md.sem);
 |`MD_GetDoNotDisturb`|function|
 |`MD_GetDomain`|function|
 |`MD_GetDomainCount`|function|
+|`MD_GetDomainIP`|function|
+|`MD_GetDomainIP6`|function|
 |`MD_GetDomainNameUsingIP`|function|
 |`MD_GetDomainNames`|function|
 |`MD_GetDomainsGAB`|function|
@@ -241,6 +250,7 @@ objectToMdTable('`sem` object', md.sem);
 |`MD_GetMaxDiskSpace`|function|
 |`MD_GetMaxMessageCount`|function|
 |`MD_GetMustChangePassword`|function|
+|`MD_GetMyIPAddresses`|function|
 |`MD_GetPassword`|function|
 |`MD_GetPasswordCreateDate`|function|
 |`MD_GetProcessCalendarRequests`|function|
