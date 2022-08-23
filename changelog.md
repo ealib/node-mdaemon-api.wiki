@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 
 - define MD_AppPassword
+- implement MD_AppPasswordCreate
 - implement MD_AppPasswordDelete
 - implement MD_AppPasswordDeleteAll
 - implement MD_AppPasswordGetByID
