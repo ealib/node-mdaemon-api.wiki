@@ -26,6 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - build with MDaemon 22.0.2 headers
 - build with Node.js 16.17.0 headers
 - minor optimization in MD_AppPasswordGetCount
+- minor optimization in MD_GetAppDir
 
 ### Fixed
 
