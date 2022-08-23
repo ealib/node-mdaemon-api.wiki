@@ -20,6 +20,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement MD_AppPasswordGetByID
 - implement MD_AppPasswordRename
 - implement MD_AppPasswordValidate
+- implement MD_GetDomainIP
+- implement MD_GetDomainIP6
 - implement MD_GetMyIPAddresses
 
 ## Changed
