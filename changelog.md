@@ -8,6 +8,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
+## 22.0.3-alpha.19 - *unreleased*
+
+### Changed
+
+- build with MDaemon 22.0.3 headers
+- build with Node.js 16.17.1 headers
+  
 ## 22.0.2-alpha.18 - 2022-08-23
 
 ### Added
@@ -24,7 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement MD_GetDomainIP6
 - implement MD_GetMyIPAddresses
 
-## Changed
+### Changed
 
 - build with MDaemon 22.0.2 headers
 - build with Node.js 16.17.0 headers
