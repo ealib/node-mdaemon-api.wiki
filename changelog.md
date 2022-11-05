@@ -10,10 +10,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## 22.0.3-alpha.19 - *unreleased*
 
+### Added
+
+- implement MD_SetUserInfo
+
 ### Changed
 
 - build with MDaemon 22.0.3 headers
-- build with Node.js 16.17.1 headers
+- build with Node.js 16.18.0 headers
   
 ## 22.0.2-alpha.18 - 2022-08-23
 
