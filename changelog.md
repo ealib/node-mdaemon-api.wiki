@@ -17,7 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 
 - build with MDaemon 22.0.3 headers
-- build with Node.js 16.18.0 headers
+- build with Node.js 18.12.1 headers
   
 ## 22.0.2-alpha.18 - 2022-08-23
 
