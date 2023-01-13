@@ -5,5 +5,5 @@
 - [MDaemon's SDK](md-sdk)
 
 ---
-> MDaemon is copyright © 1996-2022 [MDaemon Technologies Ltd.](https://www.altn.com/Company/)
+> MDaemon is copyright © 1996-2023 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
 ---
