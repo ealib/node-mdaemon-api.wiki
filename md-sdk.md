@@ -345,7 +345,25 @@ look into `C:\MDaemon\Docs\API` for the SDK documentation and examples.
   * `PluginAPI.h`
   * `Plugins.txt`
 
+## My `include/altn` directory tree
+
+* `include/altn`
+  * `DLL`
+    * `DynScrnDLL`
+      * `DynScrn.h`
+  * `MDCalendarDLL`
+    * `MDCalendarImports.cpp`
+    * `MDCalendarImports.h`
+  * `MDServer`
+    * `PluginAPI.h`
+  * `MDUserCOM`
+    * `MDUserCOM_i.c`
+    * `MDUserCOM.h`
+  * `MDUserDLL`
+    * `MDUserImports.cpp`
+    * `MDUserImports.h`
+  
 ---
-> MDaemon is copyright © 1996-2022 [MDaemon Technologies Ltd.](https://www.altn.com/Company/)
+> MDaemon is copyright © 1996-2023 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
 ---
 [Home](Home)
