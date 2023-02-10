@@ -8,6 +8,61 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
+## 23.0.0-alpha.20 - unreleased
+
+> **BREAKING CHANGES**
+>
+> Most document-related APIs changed signature due to impossibility to
+> project MDaemon's document handlers to Node.js. From now on, from
+> Node.js, a user's document is identified by a pair: (*path*, *id*).
+> You get the IDs of documents present in a user's directory using the
+> API `MD_DocumentGetMultipleItems`.
+>
+> Affected APIs
+>
+> - `MD_DocumentFreeItem` (removed because no longer necessary)
+> - `MD_DocumentGetId` (removed because no longer necessary)
+> - `MD_DocumentGetItem` (removed and replaced by `readDocumentInfo`
+>   and `readDocumentInfoSync`)
+> - `MD_DocumentGetFileName`
+> - `MD_DocumentGetFileSize`
+> - `MD_DocumentGetModifiedBy`
+> - `MD_DocumentGetModifiedTime`
+
+### Added
+
+- implement `MD_ContactGetBlackListFolder`
+- implement `MD_ContactGetPublicFolder`
+- implement `MD_ContactGetWhiteListFolder`
+- implement `MD_DocumentGetMultipleItems`
+- implement `MD_GetRemoteQueues`
+- implement `MD_InitUserInfoByTemplate`
+- implement `MD_IsAlreadyAQueue`
+- implement `domainExistsSync` (**NEW**)
+- implement `readDocumentInfoSync` (**NEW**)
+- implement `readDocumentInfo` (**NEW**)
+- implement `readMailingListMembersSync` (**NEW**)
+
+### Removed
+
+- remove `MD_DocumentFreeItem`
+- remove `MD_DocumentGetId`
+- remove `MD_DocumentGetItem`
+
+### Changed
+
+- built with MDaemon 23.0.0 headers
+- built with Node.js 18.14.0 headers
+- works with Node.js LTS 18.x.y
+- change signature `MD_DocumentGetFileName`
+- change signature `MD_DocumentGetFileSize`
+- change signature `MD_DocumentGetModifiedBy`
+- change signature `MD_DocumentGetModifiedTime`
+
+### Fixed
+
+- SYSTEMTIME to ES Date conversion fixed
+
 ## 22.0.3-alpha.19 - 2022-11-26
 
 ### Added
@@ -201,6 +256,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - CHANGELOG.md created
 
 ---
-> MDaemon is copyright © 1996-2022 [MDaemon Technologies Ltd.](https://www.altn.com/Company/)
+> MDaemon is copyright © 1996-2023 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
 ---
 [Home](Home)
