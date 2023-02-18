@@ -22,8 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 >
 > - `MD_DocumentFreeItem` (removed because no longer necessary)
 > - `MD_DocumentGetId` (removed because no longer necessary)
-> - `MD_DocumentGetItem` (removed and replaced by `readDocumentInfo`
->   and `readDocumentInfoSync`)
+> - `MD_DocumentGetItem` (removed and replaced by `readDocumentInfo` and `readDocumentInfoSync`, which have similar functionality)
 > - `MD_DocumentGetFileName`
 > - `MD_DocumentGetFileSize`
 > - `MD_DocumentGetModifiedBy`
