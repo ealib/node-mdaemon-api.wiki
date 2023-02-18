@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 23.0.0-alpha.20 - unreleased
+## 23.0.0-alpha.20 - 2023-02-18
 
 > **BREAKING CHANGES**
 >
