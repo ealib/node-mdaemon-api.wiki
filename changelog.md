@@ -51,7 +51,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 
 - built with MDaemon 23.0.0 headers
-- built with Node.js 18.14.0 headers
+- built with Node.js 18.14.1 headers
 - works with Node.js LTS 18.x.y
 - change signature `MD_DocumentGetFileName`
 - change signature `MD_DocumentGetFileSize`
