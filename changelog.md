@@ -10,9 +10,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## 23.0.0-alpha.21 - unreleased
 
-- implement `domainExists` (**NEW**)
-
 ### Added
+
+- implement `domainExists` (**NEW**)
 
 ## 23.0.0-alpha.20 - 2023-02-18
 
