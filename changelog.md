@@ -13,6 +13,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 
 - implement `domainExists` (**NEW**)
+- implement `readUserRolesSync` (**NEW**)
+- implement `readUserRoles` (**NEW**)
 
 ### Changed
 
