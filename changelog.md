@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
-- built with Node.js 18.14.2 headers
+- built with Node.js 18.15.0 headers
 
 
 ## 23.0.0-alpha.20 - 2023-02-18
