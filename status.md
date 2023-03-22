@@ -66,13 +66,13 @@ objectToMdTable('Top level', md);
 objectToMdTable('`sem` object', md.sem);
 ```
 
+## v23.0.0-alpha.21 Exports
 
-## v23.0.0-alpha.20 Exports
-
-### Top level (307)
+### Top level (311)
 
 |Name|ES Type|
 |---:|:-----:|
+|`domainExists`|function|
 |`domainExistsSync`|function|
 |`getMdInfo`|function|
 |`getModuleInfo`|function|
@@ -84,6 +84,7 @@ objectToMdTable('`sem` object', md.sem);
 |`readDomains`|function|
 |`readDomainsSync`|function|
 |`readMailingListMembersSync`|function|
+|`readMailingListMembers`|function|
 |`readMailingList`|function|
 |`readMailingListSync`|function|
 |`readMailingLists`|function|
@@ -94,6 +95,8 @@ objectToMdTable('`sem` object', md.sem);
 |`readUserTemplatesSync`|function|
 |`readUsers`|function|
 |`readUsersSync`|function|
+|`readUserRoles`|function|
+|`readUserRolesSync`|function|
 |`isReady`|boolean|
 |`mdAppPath`|string|
 |`sem`|object|
