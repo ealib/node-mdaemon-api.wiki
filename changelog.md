@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
+## 23.0.0-alpha.22 - unreleased
+
+### Changed
+
+- built with Node.js 18.16.0 headers
+
 ## 23.0.0-alpha.21 - 2023-03-22
 
 ### Added
