@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
-- built with Node.js 18.16.0 headers
+- built with Node.js 18.16.1 headers
 
 ## 23.0.0-alpha.21 - 2023-03-22
 
