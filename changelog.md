@@ -12,8 +12,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
+- add `MD_UserInfo.EnableAIMessageFeatures`
+- implement `MD_GetEnableAIMessageFeatures`
 - implement `MD_NoteDeleteAllItems`
 - implement `MD_NoteInitNoteItem`
+- implement `MD_SetEnableAIMessageFeatures`
 - implement `MD_TaskGetIDFromiCalUid`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
