@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - implement `MD_NoteDeleteAllItems`
 - implement `MD_NoteInitNoteItem`
+- implement `MD_TaskDeleteTaskItem`
 - implement `MD_TaskGetIDFromiCalUid`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
@@ -29,8 +30,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 
 - add new field `MD_UserInfo.EnableAIMessageFeatures`
-- build with MDaemon 23.5.0 headers
-- built with Node.js 18.18.2 headers
+- built with MDaemon 23.5.0 headers
+- built with Node.js 20.10.0 headers
+- compatible with Node.js 20
 
 ## 23.0.0-alpha.21 - 2023-03-22
 
