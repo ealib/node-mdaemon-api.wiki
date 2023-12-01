@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 23.5.0-alpha.23 - unreleased
+## 23.5.1-alpha.23 - unreleased
 
 ### Added
 
@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 
-## 23.5.0-alpha.22 - unreleased
+## 23.5.1-alpha.22 - unreleased
 
 ### Added
 
