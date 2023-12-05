@@ -30,6 +30,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Changed
 
 - add new field `MD_UserInfo.EnableAIMessageFeatures`
+- `readMailingListMembersSync` has optional 2nd parameter `includeQueries`
+- `readMailingListMembers` has optional 3rd parameter `includeQueries`
+- `MD_ListMember` interface has optional property `Flags`
 - built with MDaemon 23.5.0 headers
 - built with Node.js 20.10.0 headers
 - compatible with Node.js 20
