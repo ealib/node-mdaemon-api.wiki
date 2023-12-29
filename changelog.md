@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 23.5.1-alpha.23 - unreleased
+## 23.5.1-alpha.24 - unreleased
 
 ### Added
 
@@ -19,6 +19,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 
+## 23.5.1-alpha.23 - 2023-12-29
+
+### Fixed
+
+- fix `MD_AppPasswordGetAll`
+- fix some memory leaks in application password code
+
+### Changed
+
+- `MD_ListWriteMember` simplified
+- built with MDaemon 23.5.1 headers
+  
 ## 23.5.1-alpha.22 - 2023-12-06
 
 This is an intermediate version whose sole purpose is to make the module compatible with the 23.5.x series of MDaemon and the 20.x series of Node.js.
