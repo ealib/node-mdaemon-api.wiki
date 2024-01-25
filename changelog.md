@@ -8,16 +8,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 23.5.1-alpha.24 - unreleased
+## 23.5.1-alpha.25 - unreleased
+
+### Added
+
+- implement `MD_NoteInitNoteItem`
+- implement `MD_NoteItemCompare`
+- implement `MD_TaskDeleteTaskItem`
+- implement `MD_TaskGetTaskItem`
+- implement `MD_TaskInitTaskItem`
+
+## 23.5.1-alpha.24 - 2024-01-25
 
 ### Added
 
 - implement `MD_NoteDeleteAllItems`
-- implement `MD_NoteInitNoteItem`
-- implement `MD_TaskDeleteTaskItem`
 - implement `MD_TaskGetIDFromiCalUid`
-- implement `MD_TaskGetTaskItem`
-- implement `MD_TaskInitTaskItem`
+
+### Changed
+
+- built with Node.js 20.11.0 headers
 
 ## 23.5.1-alpha.23 - 2023-12-29
 
@@ -311,6 +321,6 @@ This is an intermediate version whose sole purpose is to make the module compati
 - CHANGELOG.md created
 
 ---
-> MDaemon is copyright © 1996-2023 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
+> MDaemon is copyright © 1996-2024 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
 ---
 [Home](Home)
