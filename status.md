@@ -66,9 +66,9 @@ objectToMdTable('Top level', md);
 objectToMdTable('`sem` object', md.sem);
 ```
 
-## v23.5.1-alpha.22 Exports
+## v23.5.1-alpha.24 Exports
 
-### Top level (315)
+### Top level (316)
 
 |Name|ES Type|
 |---:|:-----:|
@@ -275,9 +275,9 @@ objectToMdTable('`sem` object', md.sem);
 |`MD_ListWriteMember`|function|
 |`MD_LogonUser`|function|
 |`MD_NoteDeleteAllAttachments`|function|
+|`MD_NoteDeleteAllItems`|function|
 |`MD_NoteGetDefaultFolder`|function|
 |`MD_NoteGetNoteItem`|function|
-|`MD_NoteItemCompare`|function|
 |`MD_PostAppMessage`|function|
 |`MD_RegisterWindow`|function|
 |`MD_ReloadUsers`|function|
@@ -331,6 +331,7 @@ objectToMdTable('`sem` object', md.sem);
 |`MD_SpoolMessage`|function|
 |`MD_StripSubAddressedPath`|function|
 |`MD_TaskGetDefaultFolder`|function|
+|`MD_TaskGetIDFromiCalUid`|function|
 |`MD_TemplateCopy`|function|
 |`MD_TemplateDelete`|function|
 |`MD_TemplateExists`|function|
