@@ -466,7 +466,7 @@ objectToMdTable('`sem` object', md.sem);
 
 ---
 
-> MDaemon is copyright © 1996-2023 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
+> MDaemon is copyright © 1996-2024 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
 
 ---
 

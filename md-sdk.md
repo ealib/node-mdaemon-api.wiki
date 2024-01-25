@@ -364,6 +364,6 @@ look into `C:\MDaemon\Docs\API` for the SDK documentation and examples.
     * `MDUserImports.h`
   
 ---
-> MDaemon is copyright © 1996-2023 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
+> MDaemon is copyright © 1996-2024 [MDaemon Technologies Ltd.](https://mdaemon.com/pages/about-us)
 ---
 [Home](Home)
