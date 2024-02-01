@@ -8,15 +8,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 23.5.2-alpha.25 - unreleased
+## 23.5.2-alpha.26 - unreleased
 
 ### Added
 
-- implement `MD_NoteInitNoteItem`
 - implement `MD_NoteItemCompare`
 - implement `MD_TaskDeleteTaskItem`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
+
+## 23.5.2-alpha.25 - unreleased
+
+### Added
+
+- implement `MD_NoteGetNoteItem`
+- implement `MD_NoteInitNoteItem`
 
 ## 23.5.1-alpha.24 - 2024-01-25
 
