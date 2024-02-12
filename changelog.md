@@ -17,12 +17,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 
-## 23.5.2-alpha.25 - unreleased
+## 23.5.2-alpha.25 - 2024-02-12
 
 ### Added
 
-- complete `MD_NoteGetNoteItem`
 - implement `MD_NoteInitNoteItem`
+
+### Fixed
+
+- complete `MD_NoteGetNoteItem`
 
 ## 23.5.1-alpha.24 - 2024-01-25
 
