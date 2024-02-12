@@ -21,7 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
-- implement `MD_NoteGetNoteItem`
+- complete `MD_NoteGetNoteItem`
 - implement `MD_NoteInitNoteItem`
 
 ## 23.5.1-alpha.24 - 2024-01-25

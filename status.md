@@ -66,9 +66,9 @@ objectToMdTable('Top level', md);
 objectToMdTable('`sem` object', md.sem);
 ```
 
-## v23.5.1-alpha.24 Exports
+## v23.5.2-alpha.25 Exports
 
-### Top level (316)
+### Top level (317)
 
 |Name|ES Type|
 |---:|:-----:|
@@ -278,6 +278,7 @@ objectToMdTable('`sem` object', md.sem);
 |`MD_NoteDeleteAllItems`|function|
 |`MD_NoteGetDefaultFolder`|function|
 |`MD_NoteGetNoteItem`|function|
+|`MD_NoteInitNoteItem`|function|
 |`MD_PostAppMessage`|function|
 |`MD_RegisterWindow`|function|
 |`MD_ReloadUsers`|function|
