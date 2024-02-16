@@ -17,6 +17,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 
+### Changed
+
+- built with [Node.js 20.11.1](https://nodejs.org/en/blog/release/v20.11.1) headers
+
 ## 23.5.2-alpha.25 - 2024-02-12
 
 ### Added
