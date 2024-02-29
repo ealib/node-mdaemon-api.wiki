@@ -22,6 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - implement `MD_NoteGetAllItems`
 - implement `MD_NoteItemCompare`
+- implement `MD_NoteWriteNoteItem`
 
 ### Changed
 
