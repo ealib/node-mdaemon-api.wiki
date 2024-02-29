@@ -24,6 +24,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_NoteItemCompare`
 - implement `MD_NoteWriteNoteItem`
 
+### Fixed
+
+- memory leak in `MD_NoteItemCompare`
+- missing `MD_NoteItemCompare` TypeScript declaration
+
 ### Changed
 
 - built with [Node.js 20.11.1](https://nodejs.org/en/blog/release/v20.11.1) headers
