@@ -23,15 +23,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_NoteGetAllItems`
 - implement `MD_NoteItemCompare`
 - implement `MD_NoteWriteNoteItem`
+- implement `MD_VerifyGatewayInfo`
+- implement `MD_WriteGateway`
+- interface `MdGatewayFlags`
+- interface `MdApiResultBase`
+- interface `MdApiResult<TData>`
 
 ### Fixed
 
 - memory leak in `MD_NoteItemCompare`
 - missing `MD_NoteItemCompare` TypeScript declaration
+- memory leak in `MD_InitGatewayInfo`
 
 ### Changed
 
+- `MD_Gateway.Flags` changed from `number` to `MdGatewayFlags`; old numeric value is now found in `MD_Gateway.Flags.raw`
 - built with [Node.js 20.11.1](https://nodejs.org/en/blog/release/v20.11.1) headers
+- interface `MdCalResult<T>` is `MdApiResult<TData>` alias
+- interface `MdCalResultSimple` is `MdApiResultBase` alias
 
 ## 23.5.2-alpha.25 - 2024-02-12
 
