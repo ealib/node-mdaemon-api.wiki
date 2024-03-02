@@ -25,6 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_NoteWriteNoteItem`
 - implement `MD_VerifyGatewayInfo`
 - implement `MD_WriteGateway`
+- implement `gatewayExistsSync`
 - interface `MdGatewayFlags`
 - interface `MdApiResultBase`
 - interface `MdApiResult<TData>`
@@ -41,6 +42,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - built with [Node.js 20.11.1](https://nodejs.org/en/blog/release/v20.11.1) headers
 - interface `MdCalResult<T>` is `MdApiResult<TData>` alias
 - interface `MdCalResultSimple` is `MdApiResultBase` alias
+- function `MD_NoteDeleteAllItems` returns `MdApiResultBase`
+- function `MD_NoteWriteNoteItem` returns `MdApiResultBase`
+- function `MD_NoteGetNoteItem` returns `MdApiResult<MD_NoteItem>`
 
 ## 23.5.2-alpha.25 - 2024-02-12
 
