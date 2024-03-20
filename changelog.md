@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 - implement `sem.alert`
+- implement `sem.clearQuotaCounts`
 
 ## 23.5.2-alpha.26 - 2024-03-02
 
