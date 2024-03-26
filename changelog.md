@@ -8,15 +8,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 23.5.3-alpha.27 - unreleased
+## 23.5.3-alpha.28 - unreleased
 
 ### Added
 
 - implement `MD_TaskDeleteTaskItem`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
+
+## 23.5.3-alpha.27 - 2024-03-26
+
+### Added
+
 - implement `sem.alert`
 - implement `sem.clearQuotaCounts`
+- implement `sem.delUser`
+
+### Changed
+
+- built with Node.js 20.11.1 headers
+- built with MDaemon 23.5.3 headers
 
 ## 23.5.2-alpha.26 - 2024-03-02
 
