@@ -6,7 +6,7 @@ Please, note that only _some_ functions available in the official
 [MDaemon® SDK](md-sdk) are available to Node.js via `node-mdaemon-api`
 but many more are not yet implemented.
 
-## v23.5.2-alpha.26 Exports
+## v23.5.3-alpha.27 Exports
 
 ### Top level (323 symbols)
 
@@ -336,11 +336,14 @@ but many more are not yet implemented.
 |`versions`|object|
 |`versionsMatch`|boolean|
 
-### `sem` object (71 symbols)
+### `sem` object (74 symbols)
 
 | Name | ES Type |
 |-----:|:-------:|
+|`alert`|function|
+|`clearQuotaCounts`|function|
 |`createWatchdog`|function|
+|`delUser`|function|
 |`initiateAntivirusDefinitionUpdate`|function|
 |`initiateBadQueueDelivery`|function|
 |`initiateHoldingQueueProcessing`|function|
