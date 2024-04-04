@@ -6,12 +6,14 @@ Please, note that only _some_ functions available in the official
 [MDaemon® SDK](md-sdk) are available to Node.js via `node-mdaemon-api`
 but many more are not yet implemented.
 
-## v23.5.3-alpha.27 Exports
+## v23.5.3-alpha.28 Exports
 
-### Top level (323 symbols)
+### Top level (335 symbols)
 
 | Name | ES Type |
 |-----:|:-------:|
+|`MD_AddMultiPOPItem`|function|
+|`MD_AddUser`|function|
 |`MD_AppPasswordCreate`|function|
 |`MD_AppPasswordDelete`|function|
 |`MD_AppPasswordDeleteAll`|function|
@@ -47,6 +49,7 @@ but many more are not yet implemented.
 |`MD_DeleteGateway`|function|
 |`MD_DeleteList`|function|
 |`MD_DeleteMessageFile`|function|
+|`MD_DeleteMultiPOPItem`|function|
 |`MD_DocumentCopyDocument`|function|
 |`MD_DocumentCopyFileIntoFolder`|function|
 |`MD_DocumentDeleteDocument`|function|
@@ -97,6 +100,7 @@ but many more are not yet implemented.
 |`MD_GetEnableAIMessageFeatures`|function|
 |`MD_GetEnableComAgent`|function|
 |`MD_GetEnableInstantMessaging`|function|
+|`MD_GetEnableMultiPOP`|function|
 |`MD_GetExemptFromAuthMatch`|function|
 |`MD_GetExtractInbound`|function|
 |`MD_GetExtractOutbound`|function|
@@ -121,6 +125,9 @@ but many more are not yet implemented.
 |`MD_GetMailbox`|function|
 |`MD_GetMaxDiskSpace`|function|
 |`MD_GetMaxMessageCount`|function|
+|`MD_GetMultiPOPItems`|function|
+|`MD_GetMultiPOPMaxMessageAge`|function|
+|`MD_GetMultiPOPMaxMessageSize`|function|
 |`MD_GetMustChangePassword`|function|
 |`MD_GetMyIPAddresses`|function|
 |`MD_GetPassword`|function|
@@ -159,6 +166,7 @@ but many more are not yet implemented.
 |`MD_InitGatewayInfo`|function|
 |`MD_InitListInfo`|function|
 |`MD_InitMessageInfo`|function|
+|`MD_InitMultiPOPItem`|function|
 |`MD_InitUserInfo`|function|
 |`MD_InitUserInfoByTemplate`|function|
 |`MD_InvalidateAliases`|function|
@@ -248,6 +256,7 @@ but many more are not yet implemented.
 |`MD_SetEnableAIMessageFeatures`|function|
 |`MD_SetEnableComAgent`|function|
 |`MD_SetEnableInstantMessaging`|function|
+|`MD_SetEnableMultiPOP`|function|
 |`MD_SetExemptFromAuthMatch`|function|
 |`MD_SetExtractInbound`|function|
 |`MD_SetExtractOutbound`|function|
@@ -263,6 +272,9 @@ but many more are not yet implemented.
 |`MD_SetMailbox`|function|
 |`MD_SetMaxDiskSpace`|function|
 |`MD_SetMaxMessageCount`|function|
+|`MD_SetMultiPOPItems`|function|
+|`MD_SetMultiPOPMaxMessageAge`|function|
+|`MD_SetMultiPOPMaxMessageSize`|function|
 |`MD_SetMustChangePassword`|function|
 |`MD_SetNotificationFlag`|function|
 |`MD_SetPassword`|function|
