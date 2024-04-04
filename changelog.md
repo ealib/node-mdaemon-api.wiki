@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
-## 23.5.3-alpha.28 - unreleased
+## 23.5.3-alpha.29 - unreleased
 
 ### Added
 
@@ -16,9 +16,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 
+## 23.5.3-alpha.28 - 2024-04-04
+
+### Added
+
+- implement `MD_AddUser` (experimental)
+- implement `MD_AddMultiPOPItem`
+- implement `MD_DeleteMultiPOPItem`
+- implement `MD_GetEnableMultiPOP`
+- implement `MD_GetMultiPOPItems`
+- implement `MD_GetMultiPOPMaxMessageAge`
+- implement `MD_GetMultiPOPMaxMessageSize`
+- implement `MD_InitMultiPOPItem`
+- implement `MD_SetEnableMultiPOP`
+- implement `MD_SetMultiPOPItems`
+- implement `MD_SetMultiPOPMaxMessageAge`
+- implement `MD_SetMultiPOPMaxMessageSize`
+
 ### Changed
 
-- built with Node.js 20.12.0 headers
+- built with [Node.js 20.12.0](https://nodejs.org/en/blog/release/v20.12.0) headers
 
 ## 23.5.3-alpha.27 - 2024-03-26
 
