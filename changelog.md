@@ -15,6 +15,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskDeleteTaskItem`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
+- add exports for `readUserRoles` and `readUserRolesSync` in `index.d.ts`
+
+### Changed
+
+- built with [Node v20.12.1 (LTS)](https://nodejs.org/en/blog/release/v20.12.1) headers
 
 ## 23.5.3-alpha.28 - 2024-04-04
 
