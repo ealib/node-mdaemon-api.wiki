@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 
 - implement `MD_TaskDeleteTaskItem`
+- implement `MD_TaskGetAllItems`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 - add exports for `readUserRoles` and `readUserRolesSync` in `index.d.ts`
