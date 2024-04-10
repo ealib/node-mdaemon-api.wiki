@@ -6,9 +6,9 @@ Please, note that only _some_ functions available in the official
 [MDaemon® SDK](md-sdk) are available to Node.js via `node-mdaemon-api`
 but many more are not yet implemented.
 
-## v23.5.3-alpha.28 Exports
+## v23.5.3-alpha.29 Exports
 
-### Top level (335 symbols)
+### Top level (343 symbols)
 
 | Name | ES Type |
 |-----:|:-------:|
@@ -36,10 +36,13 @@ but many more are not yet implemented.
 |`MD_ClusterGetServerId`|function|
 |`MD_ClusterLocalNodeIsPrimary`|function|
 |`MD_CompromisedPasswordCheck`|function|
+|`MD_ContactDeleteAllItems`|function|
+|`MD_ContactGetAllItems`|function|
 |`MD_ContactGetBlackListFolder`|function|
 |`MD_ContactGetDefaultFolder`|function|
 |`MD_ContactGetPublicFolder`|function|
 |`MD_ContactGetWhiteListFolder`|function|
+|`MD_ContactInitItem`|function|
 |`MD_CreateAlias`|function|
 |`MD_CreateFileName`|function|
 |`MD_CreateUserIMAPFolder`|function|
@@ -286,8 +289,13 @@ but many more are not yet implemented.
 |`MD_SetUserInfo`|function|
 |`MD_SpoolMessage`|function|
 |`MD_StripSubAddressedPath`|function|
+|`MD_TaskDeleteAllItems`|function|
+|`MD_TaskDeleteTaskItem`|function|
+|`MD_TaskGetAllItems`|function|
 |`MD_TaskGetDefaultFolder`|function|
 |`MD_TaskGetIDFromiCalUid`|function|
+|`MD_TaskGetTaskItem`|function|
+|`MD_TaskInitTaskItem`|function|
 |`MD_TemplateCopy`|function|
 |`MD_TemplateDelete`|function|
 |`MD_TemplateExists`|function|
