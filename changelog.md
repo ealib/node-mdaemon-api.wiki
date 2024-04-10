@@ -12,13 +12,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
+- implement `MD_ContactDeleteAllItems`
 - implement `MD_ContactGetAllItems`
 - implement `MD_ContactInitItem`
+- implement `MD_TaskDeleteAllItems`
 - implement `MD_TaskDeleteTaskItem`
 - implement `MD_TaskGetAllItems`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 - add exports for `readUserRoles` and `readUserRolesSync` in `index.d.ts`
+
+### Changed
+
+- built with [Node v20.12.1 (LTS)](https://nodejs.org/en/blog/release/v20.12.1) headers
+- add interface `MdFlags`
+- extend `MdMultiPOPItemFlags` from `MdFlags`
+- `MD_TaskItem.Flags` was a `number` and now is an object `MdTaskItemFlags`
+- `MD_ContactItem.Flags` was a `number` and now is an object `MdContactItemFlags`
 
 ### Changed
 
