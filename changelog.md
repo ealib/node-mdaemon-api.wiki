@@ -12,9 +12,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
+- implement `MD_ContactDeleteAllItems`
+- implement `MD_ContactGetAllItems`
+- implement `MD_ContactInitItem`
+- implement `MD_TaskDeleteAllItems`
 - implement `MD_TaskDeleteTaskItem`
+- implement `MD_TaskGetAllItems`
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
+
+### Changed
+
+- built with [Node.js 20.12.1](https://nodejs.org/en/blog/release/v20.12.1) headers
 
 ## 23.5.3-alpha.28 - 2024-04-04
 
