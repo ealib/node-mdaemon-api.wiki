@@ -30,14 +30,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - `MD_TaskItem.Flags` was a `number` and now is an object `MdTaskItemFlags`
 - `MD_ContactItem.Flags` was a `number` and now is an object `MdContactItemFlags`
 
-### Changed
-
-- built with [Node v20.12.1 (LTS)](https://nodejs.org/en/blog/release/v20.12.1) headers
-- add interface `MdFlags`
-- extend `MdMultiPOPItemFlags` from `MdFlags`
-- `MD_TaskItem.Flags` was a `number` and now is an object `MdTaskItemFlags`
-- `MD_ContactItem.Flags` was a `number` and now is an object `MdContactItemFlags`
-
 ## 23.5.3-alpha.28 - 2024-04-04
 
 ### Added
