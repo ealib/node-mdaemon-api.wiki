@@ -13,6 +13,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 
 - define interface `MD_CalItem`
+- implemented `MD_CalDeleteAllAttachments`
+- implemented `MD_CalGetCalItem`
 - implemented `MD_CalInitCalItem2`
 - implemented `MD_CalInitCalItem`
 
