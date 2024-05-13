@@ -21,7 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
-- built with [Node v20.12.2 (LTS)](https://nodejs.org/en/blog/release/v20.12.2) headers
+- built with [Node v20.13.1 (LTS)](https://nodejs.org/en/blog/release/v20.13.1) headers
 - extend `MdGatewayFlags` from `MdFlags`
 
 ## 23.5.3-alpha.29 - 2024-04-10
