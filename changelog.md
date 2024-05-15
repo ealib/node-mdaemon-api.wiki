@@ -19,6 +19,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implemented `MD_CalInitCalItem2`
 - implemented `MD_CalInitCalItem`
 
+### Fixed
+
+- fix `readUserRoles` requires two parameters, not one
+
 ### Changed
 
 - built with [Node v20.13.1 (LTS)](https://nodejs.org/en/blog/release/v20.13.1) headers
@@ -37,10 +41,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implement `MD_TaskGetTaskItem`
 - implement `MD_TaskInitTaskItem`
 - add exports for `readUserRoles` and `readUserRolesSync` in `index.d.ts`
-
-### Fixed
-
-- fix `readUserRoles` requires two parameters, not one
 
 ### Changed
 
