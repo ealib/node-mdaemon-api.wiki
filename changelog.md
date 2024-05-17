@@ -15,7 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - implemented `MD_CalDeleteAllAttachments`
 - implemented `MD_CalDeleteAllAttendees`
 
-## 23.5.3-alpha.30 - unreleased
+## 23.5.3-alpha.30 - 2024-05-17
 
 ### Added
 
