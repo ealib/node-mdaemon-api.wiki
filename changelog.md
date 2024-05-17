@@ -8,13 +8,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > are made available to the Node.js developer for ease of development
 > and completeness.
 
+## 23.5.3-alpha.31 - unreleased
+
+### Added
+
+- implemented `MD_CalDeleteAllAttachments`
+- implemented `MD_CalDeleteAllAttendees`
+
 ## 23.5.3-alpha.30 - unreleased
 
 ### Added
 
 - define interface `MD_CalItem`
-- implemented `MD_CalDeleteAllAttachments`
-- implemented `MD_CalDeleteAllAttendees`
 - implemented `MD_CalGetCalItem`
 - implemented `MD_CalInitCalItem2`
 - implemented `MD_CalInitCalItem`
