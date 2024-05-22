@@ -6,9 +6,9 @@ Please, note that only _some_ functions available in the official
 [MDaemon® SDK](md-sdk) are available to Node.js via `node-mdaemon-api`
 but many more are not yet implemented.
 
-## v23.5.3-alpha.29 Exports
+## v23.5.3-alpha.30 Exports
 
-### Top level (343 symbols)
+### Top level (346 symbols)
 
 | Name | ES Type |
 |-----:|:-------:|
@@ -23,7 +23,10 @@ but many more are not yet implemented.
 |`MD_AppPasswordRename`|function|
 |`MD_AppPasswordValidate`|function|
 |`MD_AttachmentLinkingDelete`|function|
+|`MD_CalGetCalItem`|function|
 |`MD_CalGetDefaultFolder`|function|
+|`MD_CalInitCalItem`|function|
+|`MD_CalInitCalItem2`|function|
 |`MD_ClearListSettingsCache`|function|
 |`MD_ClearSettingsCache`|function|
 |`MD_ClusterGetEnabled`|function|
